@@ -23,8 +23,8 @@ const PROJETS = [
     statut: "En cours",
     etiquettes: ["Jeu vidéo", "Unity", "C#", "Génération procédurale", "Steam", "Solo"],
     technologies: ["Unity 6", "C#", "Universal Render Pipeline (URP)", "Tilemaps", "ScriptableObjects", "Steamworks SDK", "Git / GitHub"],
-    couverture: "assets/img/shattered/monde.jpg",
-    couvertureAlt: "Monde en pixel art de Shattered Realms : une forêt dense qui rejoint une forêt enneigée et un lac",
+    couverture: "assets/img/shattered/menu-principal.jpg",
+    couvertureAlt: "Écran titre de Shattered Realms en pixel art sur fond de forêt enneigée",
     enBref: "Shattered Realms est un jeu vidéo en 2D, dessiné en pixel art, que je crée seul de A à Z. Le joueur explore un monde qui se construit automatiquement autour de lui, gère une armée et livre des combats tactiques. Le but final est de vendre le jeu sur Steam, la plus grande boutique de jeux vidéo sur ordinateur.",
     objectifs: [
       "Dans le cours de veille technologique, chaque élève devait choisir un projet lié aux technologies et le mener pendant toute la session. J'ai choisi d'apprendre tout le processus de création <strong>et de mise en marché</strong> d'un jeu indépendant.",
@@ -40,16 +40,15 @@ const PROJETS = [
     resultats: "Le cœur technique est fonctionnel : la génération infinie par chunks, le rendu par Sprite Atlas, les animations par race et l'apparition procédurale des personnages fonctionnent. Les prochaines étapes sont le contournement intelligent de l'eau et des montagnes ([[pathfinding A*|algorithme qui calcule le chemin le plus court en évitant les obstacles, comme un GPS]]), la navigation en bateau, un système de quêtes, puis l'intégration de Steamworks et la publication (prévue en décembre 2026).",
     apprentissages: "Jusqu'à maintenant, ce projet m'a appris à penser à la performance dès le départ : on ne charge que ce qui entoure le joueur. J'ai aussi appris à séparer les données du code avec les ScriptableObjects, ce qui rend le jeu beaucoup plus facile à agrandir. Enfin, la partie veille m'a fait découvrir le côté « entreprise » du jeu vidéo : frais de publication, vérification d'identité et obligations fiscales.",
     galerie: [
-      { src: "assets/img/shattered/monde.jpg", alt: "Personnage dans une forêt en pixel art à la frontière d'un biome enneigé", legende: "Exploration du monde : transition entre forêt et biome enneigé" },
-      { src: "assets/img/shattered/exploration-neige.jpg", alt: "Exploration d'un biome enneigé avec mini-carte du monde, PNJ et interface complète", legende: "Biome enneigé : mini-carte, PNJ et interface de jeu" },
-      { src: "assets/img/shattered/exploration-foret.jpg", alt: "Forêt en pixel art près d'un château avec transition vers la neige et bande de bandits", legende: "Forêt et château avec bande de bandits et mini-carte" },
-      { src: "assets/img/shattered/menu-chateau.jpg", alt: "Menu du château de Stoneshore avec recrutement, taverne, arène, marché et forgeron", legende: "Menu de château : gestion, recrutement, arène et forgeron" },
-      { src: "assets/img/shattered/bataille-deploiement.jpg", alt: "Phase de déploiement de bataille avec formations d'unités et ordres tactiques", legende: "Phase de déploiement et formations de bataille" },
-      { src: "assets/img/shattered/generation-carte.jpg", alt: "Vue de l'éditeur Unity montrant un continent de forêt et un océan générés", legende: "Carte générée automatiquement (forêt dense, côte et océan)" },
-      { src: "assets/img/shattered/editeur-unity.jpg", alt: "Interface complète de l'éditeur Unity avec la scène MapMonde", legende: "Le projet dans l'éditeur Unity 6 (scène MapMonde et ses Tilemaps)" }
+      { src: "assets/img/shattered/menu-principal.jpg", alt: "Écran titre de Shattered Realms sur fond de forêt enneigée en pixel art avec les boutons Play, Controls et Exit", legende: "Écran titre du jeu sur fond de forêt enneigée en pixel art" },
+      { src: "assets/img/shattered/creation-personnage.jpg", alt: "Écran de création de personnage montrant la race Golem, les attributs et les options de personnalisation", legende: "Création de personnage : choix de la race, attributs, traits et bénédiction" },
+      { src: "assets/img/shattered/exploration-desert.jpg", alt: "Exploration d'un biome désertique avec mini-carte du monde, fiche du personnage et guide de tutoriel", legende: "Exploration du monde : biome désertique, mini-carte et guide de démarrage" },
+      { src: "assets/img/shattered/menu-village.jpg", alt: "Menu du village de Crowharbor avec recrutement, taverne, garnison, marché, quêtes, opérations secrètes et siège", legende: "Gestion de village : recrutement, commerce, espionnage et siège" },
+      { src: "assets/img/shattered/encyclopedie-monde.jpg", alt: "Encyclopédie du monde listant les 16 royaumes, leurs clans, seigneurs vassaux, villes et forteresses", legende: "Encyclopédie du monde : royaumes, clans vassaux, villes et forteresses" },
+      { src: "assets/img/shattered/bataille-desert.jpg", alt: "Bataille tactique dans le désert avec barre de commandes, formations d'unités, météo et ordres de combat", legende: "Bataille tactique : formations, groupes d'unités, météo et ordres en temps réel" }
     ],
     videos: [
-      { src: "assets/video/shattered.mp4?v=3", poster: "assets/img/shattered/monde.jpg", legende: "Extrait actuel du développement" }
+      { src: "assets/video/shattered.mp4?v=3", poster: "assets/img/shattered/menu-principal.jpg", legende: "Extrait actuel du développement" }
     ],
     liens: []
   },
